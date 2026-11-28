@@ -87,3 +87,9 @@ body.demo-mode a:not(.demo-banner a){text-decoration-color:#a9d7c0}
 body.demo-mode .stat strong{color:#f4fff8 !important}
 body.demo-mode .stat span{color:#d5e9df}
 body.demo-mode .stat small{color:#b9d8c9}
+/* Explicitly force readable foreground colours for every demo dashboard statistic */
+body.demo-mode .stats .stat,
+body.demo-mode .stats .stat *{color:#f4fff8 !important}
+body.demo-mode .stats .stat span{color:#d5e9df !important}
+body.demo-mode .stats .stat small{color:#c2ddcf !important}
+body.demo-mode .stats .stat strong{color:#ffffff !important}
