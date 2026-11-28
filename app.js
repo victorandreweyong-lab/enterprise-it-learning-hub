@@ -1,5 +1,5 @@
 (() => {
-const D=window.LAB_DATA, DEMO_MODE=new URLSearchParams(window.location.search).get("demo")==="1", KEY=DEMO_MODE?"enterpriseITSkillsLab.demo.v1":"enterpriseITSkillsLab.v1";
+const D=window.LAB_DATA, URL_MODE=new URLSearchParams(window.location.search), DEMO_MODE=URL_MODE.get("mode")==="demo"||(URL_MODE.get("demo")==="1"&&URL_MODE.get("mode")!=="private"), KEY=DEMO_MODE?"enterpriseITSkillsLab.demo.v1":"enterpriseITSkillsLab.v1";
 const phases=[
 ["01","December 2026","Foundations","Networking, Linux, Windows, Git, cloud concepts and safe lab habits."],
 ["02","January 2027","Azure administration","Azure identity, governance, networking, compute, storage, monitoring and cost controls."],
@@ -35,7 +35,7 @@ el("cloudSignOut").onclick=async()=>{const {error}=await supabase.auth.signOut()
 el("cloudSyncNow").onclick=()=>{cloudStatus("Syncing your latest progress…");pushCloud();};
 supabase.auth.onAuthStateChange((event,session)=>{
 if(event==="SIGNED_OUT"){cloudUser=null;showAuth();cloudStatus("Signed out. Your progress remains saved on this device.");}
-else if(session&&session.user){showApp();el("cloudAccount").textContent="Signed in as "+session.user.email;if(cloudUser?.id!==session.user.id)setTimeout(()=>loadCloud(session.user),0);}
+else if(event!=="INITIAL_SESSION"&&session&&session.user){showApp();el("cloudAccount").textContent="Signed in as "+session.user.email;if(cloudUser?.id!==session.user.id)setTimeout(()=>loadCloud(session.user),0);}
 if(event==="PASSWORD_RECOVERY"){showAuth();el("authTitle").textContent="Set a new password";el("authIntro").textContent="Choose a new password for your account.";el("authPassword").autocomplete="new-password";el("authSubmit").textContent="Update password";el("authForm").onsubmit=async e=>{e.preventDefault();const {error}=await supabase.auth.updateUser({password:el("authPassword").value});authStatus(error?"Could not update password: "+error.message:"Password updated. You can now sign in.");if(!error){authStatus("Password updated. You are now signed in.");showApp();}};}
 });
 const {data,error}=await supabase.auth.getSession();
