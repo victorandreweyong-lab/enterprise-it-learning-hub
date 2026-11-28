@@ -1,5 +1,5 @@
 (() => {
-const D=window.LAB_DATA, URL_MODE=new URLSearchParams(window.location.search), DEMO_MODE=URL_MODE.get("mode")==="demo"||(URL_MODE.get("demo")==="1"&&URL_MODE.get("mode")!=="private"), KEY=DEMO_MODE?"enterpriseITSkillsLab.demo.v1":"enterpriseITSkillsLab.v1";
+const D=window.LAB_DATA, URL_MODE=new URLSearchParams(window.location.search), PRIVATE_SIGNIN=URL_MODE.get("mode")==="private", DEMO_MODE=URL_MODE.get("mode")==="demo"||(URL_MODE.get("demo")==="1"&&!PRIVATE_SIGNIN), KEY=DEMO_MODE?"enterpriseITSkillsLab.demo.v1":"enterpriseITSkillsLab.v1";
 const phases=[
 ["01","December 2026","Foundations","Networking, Linux, Windows, Git, cloud concepts and safe lab habits."],
 ["02","January 2027","Azure administration","Azure identity, governance, networking, compute, storage, monitoring and cost controls."],
@@ -25,7 +25,7 @@ heading.insertAdjacentHTML("afterend",'<article class="panel cloud-panel"><div c
 const authStatus=message=>{const node=el("authStatus");if(node)node.textContent=message;};
 if(!window.supabase||!cloudConfig.url||!cloudConfig.anonKey){authStatus("Cloud configuration is missing. Please contact the site administrator.");return;}
 supabase=window.supabase.createClient(cloudConfig.url,cloudConfig.anonKey);
-const showApp=()=>{document.body.classList.remove("auth-required");el("authGate").hidden=true;};
+const showApp=()=>{document.body.classList.remove("auth-required");el("authGate").hidden=true;el("demoBanner").hidden=true;};
 const showAuth=()=>{document.body.classList.add("auth-required");el("authGate").hidden=false;};
 const setBusy=busy=>{el("authSubmit").disabled=busy;el("authSubmit").textContent=busy?"Please wait…":"Sign in";};
 el("authForm").onsubmit=async e=>{e.preventDefault();const email=el("authEmail").value.trim(),password=el("authPassword").value;setBusy(true);authStatus("Signing you in…");const {data,error}=await supabase.auth.signInWithPassword({email,password});setBusy(false);if(error)authStatus("Sign-in failed: "+error.message);else if(data.session){showApp();authStatus("Signed in. Loading your learning progress…");}};
@@ -40,7 +40,7 @@ if(event==="PASSWORD_RECOVERY"){showAuth();el("authTitle").textContent="Set a ne
 });
 const {data,error}=await supabase.auth.getSession();
 if(error){showAuth();authStatus("Could not check sign-in status: "+error.message);return;}
-if(data.session){showApp();el("cloudAccount").textContent="Signed in as "+data.session.user.email;await loadCloud(data.session.user);}else{showAuth();authStatus("Sign in to access your learning dashboard and cloud progress.");}
+if(data.session&&!PRIVATE_SIGNIN){showApp();el("cloudAccount").textContent="Signed in as "+data.session.user.email;await loadCloud(data.session.user);}else{showAuth();authStatus("Sign in to access your learning dashboard and cloud progress.");}
 }
 const el=id=>document.getElementById(id);
 initCloud();
