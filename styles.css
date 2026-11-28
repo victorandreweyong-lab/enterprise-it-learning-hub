@@ -22,3 +22,6 @@
 .auth-form button:disabled{opacity:.6;cursor:wait}
 
 body.auth-required>header,body.auth-required>main,body.auth-required>footer{display:none}
+
+/* Public, read-only demo */
+.demo-banner{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(4vw,22px);background:#e7f6f4;border-bottom:1px solid #b9e1dc;color:#174b55;font-size:12px}.demo-banner a,.demo-link{color:#176b87;font-weight:700;text-decoration:none}.demo-link{display:block;text-align:center;margin-top:20px;font-size:13px}.demo-banner a{white-space:nowrap}.project-card button:disabled{opacity:.75;cursor:not-allowed}body.auth-required .demo-banner{display:none}@media(max-width:560px){.demo-banner{align-items:flex-start;flex-direction:column}}
