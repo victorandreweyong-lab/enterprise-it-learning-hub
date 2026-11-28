@@ -82,3 +82,8 @@ body.demo-mode .resource-card h3,
 body.demo-mode .glossary-item h3,
 body.demo-mode .phase h3{color:#f0fff6}
 body.demo-mode a:not(.demo-banner a){text-decoration-color:#a9d7c0}
+
+/* High-contrast demo statistics: duration, weekly commitment and study-hour figures */
+body.demo-mode .stat strong{color:#f4fff8 !important}
+body.demo-mode .stat span{color:#d5e9df}
+body.demo-mode .stat small{color:#b9d8c9}
