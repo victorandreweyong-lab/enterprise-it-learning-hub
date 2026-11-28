@@ -1,5 +1,6 @@
 (() => {
-const D=window.LAB_DATA, URL_MODE=new URLSearchParams(window.location.search), PRIVATE_SIGNIN=URL_MODE.get("mode")==="private", DEMO_MODE=URL_MODE.get("mode")==="demo"||(URL_MODE.get("demo")==="1"&&!PRIVATE_SIGNIN), KEY=DEMO_MODE?"enterpriseITSkillsLab.demo.v1":"enterpriseITSkillsLab.v1";
+const D=window.LAB_DATA, URL_MODE=new URLSearchParams(window.location.search), PRIVATE_SIGNIN=URL_MODE.get("mode")==="private", LEGACY_DEMO_LINK=URL_MODE.get("demo")==="1"&&URL_MODE.get("mode")!=="demo", DEMO_MODE=URL_MODE.get("mode")==="demo", KEY=DEMO_MODE?"enterpriseITSkillsLab.demo.v1":"enterpriseITSkillsLab.v1";
+if(LEGACY_DEMO_LINK){window.location.replace("demo.html");return;}
 const phases=[
 ["01","December 2026","Foundations","Networking, Linux, Windows, Git, cloud concepts and safe lab habits."],
 ["02","January 2027","Azure administration","Azure identity, governance, networking, compute, storage, monitoring and cost controls."],
@@ -19,7 +20,7 @@ async function pushCloud(){if(!cloudUser||!supabase)return;if(cloudBusy){syncTim
 async function loadCloud(user){cloudUser=user;cloudStatus("Checking your cloud progress…");try{const {data,error}=await supabase.from("learning_progress").select("progress").eq("user_id",user.id).maybeSingle();if(error)throw error;const local=load();if(data&&data.progress){const cloud=data.progress;state={completed:{...(local.completed||{}),...(cloud.completed||{})},mastery:{...(local.mastery||{}),...(cloud.mastery||{})},projects:{...(local.projects||{}),...(cloud.projects||{})}};localStorage.setItem(KEY,JSON.stringify(state));renderAll();cloudStatus("Cloud progress loaded. Local and cloud records were combined; cloud values take priority where entries conflict.");scheduleInitialCloudSave();}else{state=local;cloudStatus("First sync: uploading the progress saved in this browser…");await pushCloud();}}catch(err){cloudStatus("Could not load cloud progress: "+err.message+" · Your browser copy is still safe.");}}
 function scheduleInitialCloudSave(){clearTimeout(syncTimer);syncTimer=setTimeout(pushCloud,500);}
 async function initCloud(){
-if(DEMO_MODE){document.body.classList.remove("auth-required");el("authGate").hidden=true;el("demoBanner").hidden=false;const backup= document.querySelector(".data-panel");if(backup)backup.style.display="none";return;}
+if(DEMO_MODE){document.body.classList.add("demo-mode");document.body.classList.remove("auth-required");el("authGate").hidden=true;el("demoBanner").hidden=false;const backup= document.querySelector(".data-panel");if(backup)backup.style.display="none";return;}
 const progress=el("progress"), heading=progress.querySelector(".section-head");
 heading.insertAdjacentHTML("afterend",'<article class="panel cloud-panel"><div class="cloud-heading"><div><span class="eyebrow">AUTOMATIC BACKUP</span><h3>Cloud sync</h3><p class="muted">Your learning record is automatically backed up while you are signed in.</p></div><span class="cloud-mark">☁</span></div><div id="cloudSignedIn" class="cloud-controls"><span id="cloudAccount"></span><button class="secondary" id="cloudSignOut">Sign out</button><button class="secondary" id="cloudSyncNow">Sync now</button></div><p id="cloudStatus" class="muted" aria-live="polite">Connecting to secure cloud storage…</p></article>');
 const authStatus=message=>{const node=el("authStatus");if(node)node.textContent=message;};
