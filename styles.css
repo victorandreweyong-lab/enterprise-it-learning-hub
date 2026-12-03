@@ -120,3 +120,6 @@ body.demo-mode .course-stage p{color:#b5d2c7}
 body.demo-mode .course-stage-head a,body.demo-mode .learning-link{color:#d5e9df}
 body.demo-mode .assignment-box{background:#19443a;border-color:#39735f;color:#e4f4ee}
 body.demo-mode .daily-report textarea{background:#173e37;border-color:#39735f;color:#d8f4e5}
+
+/* Keep the public demo focused on its original read-only preview */
+body.demo-mode [data-page="courses"],body.demo-mode #courses{display:none!important}
