@@ -811,7 +811,15 @@ window.LAB_DATA = {
       "learningStageLabel": "Stage 1 of 5 — Complete novice",
       "assignment": "Analyse a safe sample packet capture or prepared log and identify normal versus suspicious traffic.",
       "youtube": "https://www.youtube.com/results?search_query=Wireshark%20network%20traffic%20analysis%20beginner%20tutorial",
-      "securityIntegrated": true
+      "securityIntegrated": true,
+      "networkPractice": {
+        "title": "Read a network protocol capture",
+        "outcome": "Learn how Ethernet, ARP, ICMP, TCP, UDP, DNS and HTTP(S) appear in packet captures. Understand source/destination addresses, ports, handshakes and latency.",
+        "lab": "Open a supplied Wireshark sample capture or capture traffic from your own device. Filter for DNS, ICMP and TCP; identify endpoints and explain one normal connection.",
+        "deliverable": "Create an annotated packet-analysis report with five observations and a simple client-to-server flow diagram.",
+        "tools": "Wireshark; sample captures; TCP/IP reference",
+        "resource": "https://www.wireshark.org/docs/"
+      }
     },
     {
       "id": "D017",
@@ -861,7 +869,15 @@ window.LAB_DATA = {
       "learningStage": 1,
       "learningStageLabel": "Stage 1 of 5 — Complete novice",
       "assignment": "Complete a practical deliverable for IP addressing and subnetting: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=IP%20addressing%20and%20subnetting%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=IP%20addressing%20and%20subnetting%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Plan IPv4 addresses and subnet a small office",
+        "outcome": "Calculate network IDs, usable ranges, gateways and broadcast addresses. Practise CIDR and VLSM for a growing office.",
+        "lab": "Use Packet Tracer or an offline subnet calculator to plan staff, server, printer, management and guest subnets for a 20-user office.",
+        "deliverable": "Submit an IP addressing spreadsheet with subnet, VLAN, gateway, DHCP range and reserved addresses.",
+        "tools": "Cisco Packet Tracer; subnet calculator",
+        "resource": "https://skillsforall.com/"
+      }
     },
     {
       "id": "D018",
@@ -912,7 +928,15 @@ window.LAB_DATA = {
       "learningStageLabel": "Stage 1 of 5 — Complete novice",
       "assignment": "Produce a network-services risk register with practical controls and monitoring ideas.",
       "youtube": "https://www.youtube.com/results?search_query=DNS%20DHCP%20routing%20security%20best%20practices%20tutorial",
-      "securityIntegrated": true
+      "securityIntegrated": true,
+      "networkPractice": {
+        "title": "Configure and troubleshoot DNS, DHCP and NAT",
+        "outcome": "Understand how clients receive addresses, resolve names and reach external networks. Learn scopes, leases, reservations, forwarders and NAT/PAT.",
+        "lab": "Build a small simulated LAN. Configure DHCP and DNS where supported; otherwise model the services and troubleshoot supplied failure scenarios.",
+        "deliverable": "Produce a service configuration sheet and troubleshooting runbook for DNS failure, DHCP exhaustion and incorrect gateway settings.",
+        "tools": "Packet Tracer; Windows Server evaluation or Linux lab",
+        "resource": "https://learn.microsoft.com/en-us/windows-server/networking/"
+      }
     },
     {
       "id": "D019",
@@ -1215,7 +1239,15 @@ window.LAB_DATA = {
       "learningStage": 1,
       "learningStageLabel": "Stage 1 of 5 — Complete novice",
       "assignment": "Complete a practical deliverable for Azure portal orientation: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=Azure%20portal%20orientation%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=Azure%20portal%20orientation%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Build your first LAN in Cisco Packet Tracer",
+        "outcome": "Identify routers, switches, access points, PCs, servers and links. Build a simple star topology and understand link status.",
+        "lab": "Install Packet Tracer using Cisco Networking Academy/Skills for All instructions. Connect one router, one switch and five end devices; configure basic IP addresses and test pings.",
+        "deliverable": "Save the Packet Tracer file and submit a labelled topology, IP table and connectivity test results.",
+        "tools": "Cisco Packet Tracer",
+        "resource": "https://www.netacad.com/cisco-packet-tracer"
+      }
     },
     {
       "id": "D025",
@@ -1265,7 +1297,15 @@ window.LAB_DATA = {
       "learningStage": 1,
       "learningStageLabel": "Stage 1 of 5 — Complete novice",
       "assignment": "Complete a practical deliverable for Subscriptions and resource groups: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=Subscriptions%20and%20resource%20groups%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=Subscriptions%20and%20resource%20groups%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Gather requirements and size a micro-business network",
+        "outcome": "Translate user counts and business needs into device, Wi-Fi, coverage, cabling, internet and security requirements. Learn when a managed switch or business firewall is justified.",
+        "lab": "Create a fictional 10-person retail/office scenario. Inventory users, endpoints, printers, CCTV/POS/IoT devices, guest access, growth and uptime needs.",
+        "deliverable": "Prepare a bill of materials with device roles, quantities, selection rationale, assumptions and a simple network diagram.",
+        "tools": "Spreadsheet; Packet Tracer; vendor datasheets",
+        "resource": "https://www.cisco.com/c/en/us/solutions/small-business.html"
+      }
     },
     {
       "id": "D026",
@@ -1468,7 +1508,15 @@ window.LAB_DATA = {
       "learningStage": 2,
       "learningStageLabel": "Stage 2 of 5 — Beginner",
       "assignment": "Complete a practical deliverable for Azure virtual networks: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=Azure%20virtual%20networks%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=Azure%20virtual%20networks%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Design an Azure virtual network for an SME",
+        "outcome": "Understand VNets, address spaces, subnets, NICs, private/public IPs and regional scope. Avoid overlapping address ranges.",
+        "lab": "Draw an Azure design for web, application, database and management tiers. Use Microsoft Learn sandbox or portal only if available; do not leave paid resources running.",
+        "deliverable": "Submit an Azure VNet diagram, CIDR plan, subnet purpose and connectivity matrix.",
+        "tools": "Microsoft Learn; Azure portal or diagram tool",
+        "resource": "https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview"
+      }
     },
     {
       "id": "D030",
@@ -1519,7 +1567,15 @@ window.LAB_DATA = {
       "learningStageLabel": "Stage 2 of 5 — Beginner",
       "assignment": "Design NSG rules for a sample web application; explain each allowed and denied flow.",
       "youtube": "https://www.youtube.com/results?search_query=Azure%20network%20security%20groups%20NSG%20security%20tutorial",
-      "securityIntegrated": true
+      "securityIntegrated": true,
+      "networkPractice": {
+        "title": "Apply network segmentation and Azure NSG rules",
+        "outcome": "Use network security groups to control allowed traffic between subnets and workloads. Understand least privilege and rule priority.",
+        "lab": "Create a traffic matrix for a three-tier sample application. Define which sources may reach web, app, database and admin services; test rules in a safe lab or simulation.",
+        "deliverable": "Submit an NSG rule table with source, destination, port, protocol, action, priority and business reason.",
+        "tools": "Azure NSG; Packet Tracer ACL simulation",
+        "resource": "https://learn.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview"
+      }
     },
     {
       "id": "D031",
@@ -1569,7 +1625,15 @@ window.LAB_DATA = {
       "learningStage": 2,
       "learningStageLabel": "Stage 2 of 5 — Beginner",
       "assignment": "Complete a practical deliverable for Virtual machines: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=Virtual%20machines%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=Virtual%20machines%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Connect and troubleshoot virtual machines",
+        "outcome": "Understand virtual NICs, private/public IPs, DNS settings, routes and secure administrative access to VMs.",
+        "lab": "Map a VM connectivity path from client to NIC, subnet, route table and security rule. Practise ping/PowerShell Test-NetConnection or Linux ping/curl in a local lab.",
+        "deliverable": "Create a VM network troubleshooting checklist covering addressing, name resolution, route, firewall and service listening state.",
+        "tools": "Azure VM; PowerShell; Linux terminal",
+        "resource": "https://learn.microsoft.com/en-us/azure/virtual-machines/"
+      }
     },
     {
       "id": "D032",
@@ -1721,7 +1785,15 @@ window.LAB_DATA = {
       "learningStageLabel": "Stage 2 of 5 — Beginner",
       "assignment": "Map five Azure log sources to security questions they can help answer.",
       "youtube": "https://www.youtube.com/results?search_query=Microsoft%20Sentinel%20Azure%20Monitor%20logs%20beginner%20tutorial",
-      "securityIntegrated": true
+      "securityIntegrated": true,
+      "networkPractice": {
+        "title": "Monitor network health and interpret logs",
+        "outcome": "Learn availability, latency, packet loss, throughput, interface errors, flow logs and alert thresholds.",
+        "lab": "Create a monitoring plan for router, switch, firewall, DNS and internet link. Use sample metrics/logs or a local monitoring sandbox.",
+        "deliverable": "Submit a monitoring dashboard sketch and alert matrix with symptom, threshold, severity and response owner.",
+        "tools": "Zabbix; SNMP concepts; Azure Monitor",
+        "resource": "https://www.zabbix.com/documentation/current/en/manual"
+      }
     },
     {
       "id": "D035",
@@ -1771,7 +1843,15 @@ window.LAB_DATA = {
       "learningStage": 2,
       "learningStageLabel": "Stage 2 of 5 — Beginner",
       "assignment": "Complete a practical deliverable for Azure CLI basics: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=Azure%20CLI%20basics%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=Azure%20CLI%20basics%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Use PowerShell and Azure CLI for network checks",
+        "outcome": "Use command-line tools to inspect IP configuration, DNS, routes, ports and cloud network resources.",
+        "lab": "Practise ipconfig, Get-NetIPConfiguration, Resolve-DnsName, Test-NetConnection, tracert and az network commands in read-only mode or a sandbox.",
+        "deliverable": "Save a commented network diagnostics command sheet and sample output with sensitive values removed.",
+        "tools": "PowerShell; Azure CLI",
+        "resource": "https://learn.microsoft.com/en-us/cli/azure/network"
+      }
     },
     {
       "id": "D036",
@@ -1923,7 +2003,15 @@ window.LAB_DATA = {
       "learningStageLabel": "Stage 2 of 5 — Beginner",
       "assignment": "Complete an Azure configuration review checklist and prioritise five improvements.",
       "youtube": "https://www.youtube.com/results?search_query=Azure%20security%20best%20practices%20review%20tutorial",
-      "securityIntegrated": true
+      "securityIntegrated": true,
+      "networkPractice": {
+        "title": "Review and secure a small cloud network",
+        "outcome": "Assess address planning, public exposure, segmentation, NSGs, routing, logging and administrative access.",
+        "lab": "Review a fictional Azure network design. Identify unnecessary public IPs, broad inbound rules, flat networks and missing diagnostics.",
+        "deliverable": "Create a prioritised network configuration review with risk, impact, recommendation and verification method.",
+        "tools": "Azure architecture diagrams; Microsoft Learn",
+        "resource": "https://learn.microsoft.com/en-us/azure/well-architected/service-guides/virtual-network"
+      }
     },
     {
       "id": "D039",
@@ -2225,7 +2313,15 @@ window.LAB_DATA = {
       "learningStage": 2,
       "learningStageLabel": "Stage 2 of 5 — Beginner",
       "assignment": "Complete a practical deliverable for Azure virtual networks: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=Azure%20virtual%20networks%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=Azure%20virtual%20networks%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Connect Azure VNets and plan traffic flows",
+        "outcome": "Understand VNet peering, address-space overlap, gateway transit and user-defined routes at a conceptual and lab level.",
+        "lab": "Draw two Azure VNets for head office and a shared-services environment. Map permitted traffic and identify routing considerations.",
+        "deliverable": "Submit a peering design, route table and connectivity test plan.",
+        "tools": "Azure VNet peering; route tables",
+        "resource": "https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-peering-overview"
+      }
     },
     {
       "id": "D045",
@@ -2275,7 +2371,15 @@ window.LAB_DATA = {
       "learningStage": 2,
       "learningStageLabel": "Stage 2 of 5 — Beginner",
       "assignment": "Complete a practical deliverable for AWS account structure: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=AWS%20account%20structure%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=AWS%20account%20structure%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Compare enterprise network boundaries in AWS and Azure",
+        "outcome": "Compare AWS accounts/VPCs with Azure subscriptions/VNets. Understand how ownership, region, address planning and security boundaries affect network design.",
+        "lab": "Create a side-by-side reference architecture for a small application in Azure and AWS. Keep the same business requirements and compare network components.",
+        "deliverable": "Submit a cloud networking comparison table and equivalent high-level diagrams.",
+        "tools": "AWS VPC; Azure VNet",
+        "resource": "https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html"
+      }
     },
     {
       "id": "D046",
@@ -2375,7 +2479,15 @@ window.LAB_DATA = {
       "learningStage": 2,
       "learningStageLabel": "Stage 2 of 5 — Beginner",
       "assignment": "Complete a practical deliverable for VPC fundamentals: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=VPC%20fundamentals%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=VPC%20fundamentals%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Build an AWS VPC from first principles",
+        "outcome": "Understand VPC CIDR blocks, Availability Zones, public/private subnets, internet gateways and network interfaces.",
+        "lab": "Design a two-AZ VPC with public web and private application/data subnets. Use the AWS console only in a controlled free-tier lab and remove resources afterwards.",
+        "deliverable": "Submit a VPC architecture diagram and address allocation table.",
+        "tools": "AWS VPC; diagrams.net",
+        "resource": "https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html"
+      }
     },
     {
       "id": "D048",
@@ -2425,7 +2537,15 @@ window.LAB_DATA = {
       "learningStage": 2,
       "learningStageLabel": "Stage 2 of 5 — Beginner",
       "assignment": "Complete a practical deliverable for Subnets and route tables: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=Subnets%20and%20route%20tables%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=Subnets%20and%20route%20tables%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Configure AWS subnets and route tables",
+        "outcome": "Understand main and custom route tables, local routes, internet gateway routes and private subnet egress patterns.",
+        "lab": "Create a route decision table for public and private subnets. Trace how a public web server and private database reach required destinations.",
+        "deliverable": "Submit a route table matrix with destination, target, subnet association and explanation.",
+        "tools": "AWS VPC route tables",
+        "resource": "https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Route_Tables.html"
+      }
     },
     {
       "id": "D049",
@@ -2476,7 +2596,15 @@ window.LAB_DATA = {
       "learningStageLabel": "Stage 2 of 5 — Beginner",
       "assignment": "Design a secure AWS VPC traffic matrix and justify inbound/outbound rules.",
       "youtube": "https://www.youtube.com/results?search_query=AWS%20security%20groups%20network%20ACLs%20beginner%20tutorial",
-      "securityIntegrated": true
+      "securityIntegrated": true,
+      "networkPractice": {
+        "title": "Control AWS traffic with security groups and network ACLs",
+        "outcome": "Distinguish stateful security groups from stateless network ACLs. Apply least-privilege ingress and egress rules.",
+        "lab": "Design rules for a public web tier, private app tier and database tier. Test the intended flows using a diagram or sandbox.",
+        "deliverable": "Submit a traffic-flow matrix and a short explanation of security groups versus network ACLs.",
+        "tools": "AWS security groups; network ACLs",
+        "resource": "https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Security.html"
+      }
     },
     {
       "id": "D050",
@@ -2526,7 +2654,15 @@ window.LAB_DATA = {
       "learningStage": 2,
       "learningStageLabel": "Stage 2 of 5 — Beginner",
       "assignment": "Complete a practical deliverable for EC2 instances: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=EC2%20instances%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=EC2%20instances%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Troubleshoot cloud instance connectivity",
+        "outcome": "Trace access to an EC2 instance through subnet routes, security groups, network ACLs, network interface, host firewall and listening service.",
+        "lab": "Work through five fictional SSH/RDP or application connectivity tickets. Identify the correct layer to inspect without opening broad public access.",
+        "deliverable": "Submit five ticket resolutions using a repeatable layer-by-layer troubleshooting method.",
+        "tools": "AWS EC2; Reachability Analyzer concepts; terminal tools",
+        "resource": "https://docs.aws.amazon.com/vpc/latest/reachability/what-is-reachability-analyzer.html"
+      }
     },
     {
       "id": "D051",
@@ -2676,7 +2812,15 @@ window.LAB_DATA = {
       "learningStage": 3,
       "learningStageLabel": "Stage 3 of 5 — Intermediate",
       "assignment": "Complete a practical deliverable for Load balancing: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=Load%20balancing%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=Load%20balancing%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Understand load balancing and application traffic",
+        "outcome": "Learn Layer 4 versus Layer 7 load balancing, health checks, listeners, targets, TLS termination and session persistence.",
+        "lab": "Draw a two-zone web application with a load balancer and two backend instances. Explain health-check failure and traffic distribution.",
+        "deliverable": "Submit a load-balancer design and health-check troubleshooting checklist.",
+        "tools": "AWS Elastic Load Balancing; Azure Load Balancer",
+        "resource": "https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html"
+      }
     },
     {
       "id": "D054",
@@ -2777,7 +2921,15 @@ window.LAB_DATA = {
       "learningStageLabel": "Stage 3 of 5 — Intermediate",
       "assignment": "Define a basic monitoring plan for authentication, network and workload events.",
       "youtube": "https://www.youtube.com/results?search_query=AWS%20CloudWatch%20security%20monitoring%20tutorial",
-      "securityIntegrated": true
+      "securityIntegrated": true,
+      "networkPractice": {
+        "title": "Monitor AWS network activity and cloud logs",
+        "outcome": "Understand VPC Flow Logs, CloudWatch metrics, traffic patterns and how logs support troubleshooting and investigations.",
+        "lab": "Design log coverage for VPC, subnets and network interfaces. Review sample flow-log records and identify accepted/rejected traffic.",
+        "deliverable": "Submit a logging plan with retention, access, alert use cases and example findings.",
+        "tools": "AWS VPC Flow Logs; CloudWatch",
+        "resource": "https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html"
+      }
     },
     {
       "id": "D056",
@@ -2878,7 +3030,15 @@ window.LAB_DATA = {
       "learningStage": 3,
       "learningStageLabel": "Stage 3 of 5 — Intermediate",
       "assignment": "Complete a practical deliverable for High availability: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=High%20availability%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=High%20availability%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Design network resilience and failover",
+        "outcome": "Understand redundant links, devices, gateways, availability zones, route failover, backup internet and single points of failure.",
+        "lab": "Perform a failure-mode review of a 30-user SME network. Model primary ISP failure, switch failure and access-point outage.",
+        "deliverable": "Submit a resilience diagram and recovery runbook with detection, workaround, escalation and restoration steps.",
+        "tools": "Packet Tracer; cloud architecture diagrams",
+        "resource": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/"
+      }
     },
     {
       "id": "D058",
@@ -2978,7 +3138,15 @@ window.LAB_DATA = {
       "learningStage": 3,
       "learningStageLabel": "Stage 3 of 5 — Intermediate",
       "assignment": "Complete a practical deliverable for Solutions Architect review: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=Solutions%20Architect%20review%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=Solutions%20Architect%20review%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Review a solution architecture for network quality",
+        "outcome": "Assess scalability, security, reliability, performance, operations and cost in a cloud or on-premises network design.",
+        "lab": "Review a sample network design against a checklist. Identify bottlenecks, single points of failure, over-permissive rules and avoidable cost.",
+        "deliverable": "Submit an architecture review with prioritised recommendations and trade-offs.",
+        "tools": "Azure Well-Architected; AWS Well-Architected",
+        "resource": "https://learn.microsoft.com/en-us/azure/well-architected/"
+      }
     },
     {
       "id": "D060",
@@ -3129,7 +3297,15 @@ window.LAB_DATA = {
       "learningStage": 3,
       "learningStageLabel": "Stage 3 of 5 — Intermediate",
       "assignment": "Complete a practical deliverable for VPC fundamentals: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=VPC%20fundamentals%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=VPC%20fundamentals%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Design a multi-subnet AWS VPC",
+        "outcome": "Extend a basic VPC to multiple availability zones, public/private tiers, management access and controlled egress.",
+        "lab": "Create a VPC plan for a small business application with two AZs, public entry, private workloads and isolated data services.",
+        "deliverable": "Submit a complete VPC diagram, CIDR allocation and subnet-to-route-table association matrix.",
+        "tools": "AWS VPC",
+        "resource": "https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Subnets.html"
+      }
     },
     {
       "id": "D063",
@@ -3179,7 +3355,15 @@ window.LAB_DATA = {
       "learningStage": 3,
       "learningStageLabel": "Stage 3 of 5 — Intermediate",
       "assignment": "Complete a practical deliverable for Subnets and route tables: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=Subnets%20and%20route%20tables%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=Subnets%20and%20route%20tables%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Plan routing between cloud and on-premises networks",
+        "outcome": "Understand route propagation, VPN gateways, customer gateways, virtual private gateways and address overlap risks.",
+        "lab": "Draw a fictional head-office-to-cloud connection. Trace routes in both directions and identify what must be configured on each side.",
+        "deliverable": "Submit a hybrid routing diagram, route table and pre-deployment validation checklist.",
+        "tools": "AWS Site-to-Site VPN; Azure VPN Gateway",
+        "resource": "https://docs.aws.amazon.com/vpn/latest/s2svpn/VPC_VPN.html"
+      }
     },
     {
       "id": "D064",
@@ -3230,7 +3414,15 @@ window.LAB_DATA = {
       "learningStageLabel": "Stage 3 of 5 — Intermediate",
       "assignment": "Complete a mock AWS network security review and remediation plan.",
       "youtube": "https://www.youtube.com/results?search_query=AWS%20VPC%20security%20best%20practices%20tutorial",
-      "securityIntegrated": true
+      "securityIntegrated": true,
+      "networkPractice": {
+        "title": "Audit cloud network access controls",
+        "outcome": "Review security groups, NACLs, NSGs, public IP exposure, administrative ports and logging coverage.",
+        "lab": "Inspect a supplied fictional ruleset. Identify risky wide-open rules and propose narrowly scoped replacements with owners and verification steps.",
+        "deliverable": "Submit a cloud network access review and remediation tracker.",
+        "tools": "AWS VPC; Azure NSG",
+        "resource": "https://learn.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview"
+      }
     },
     {
       "id": "D065",
@@ -4037,7 +4229,15 @@ window.LAB_DATA = {
       "learningStageLabel": "Stage 4 of 5 — Advanced practitioner",
       "assignment": "Review a sample Microsoft 365 tenant design and document its top security risks.",
       "youtube": "https://www.youtube.com/results?search_query=Microsoft%20365%20security%20best%20practices%20tutorial",
-      "securityIntegrated": true
+      "securityIntegrated": true,
+      "networkPractice": {
+        "title": "Plan network readiness for Microsoft 365 services",
+        "outcome": "Understand DNS, proxy/firewall allowlisting, TLS inspection considerations, bandwidth, latency and Microsoft 365 endpoint requirements.",
+        "lab": "Create a network readiness checklist for a 50-user Microsoft 365 deployment. Identify voice/video, identity and collaboration dependencies.",
+        "deliverable": "Submit a Microsoft 365 network readiness assessment with DNS, ports/protocols, proxy and quality checks.",
+        "tools": "Microsoft 365 network connectivity principles",
+        "resource": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-network-connectivity-principles"
+      }
     },
     {
       "id": "D081",
@@ -4441,7 +4641,15 @@ window.LAB_DATA = {
       "learningStageLabel": "Stage 4 of 5 — Advanced practitioner",
       "assignment": "Review a sample Terraform configuration and flag exposed ports, public storage and weak defaults.",
       "youtube": "https://www.youtube.com/results?search_query=Terraform%20security%20scanning%20beginner%20tutorial",
-      "securityIntegrated": true
+      "securityIntegrated": true,
+      "networkPractice": {
+        "title": "Automate cloud network infrastructure safely",
+        "outcome": "Understand infrastructure-as-code for VNets/VPCs, subnets, route tables and security rules. Learn plan/review/apply discipline.",
+        "lab": "Review or adapt a small Terraform network example. Identify CIDR ranges, routing and firewall rules; run format/validate/plan if Terraform is installed.",
+        "deliverable": "Submit a commented Terraform network configuration and a change-review checklist. Never commit cloud credentials.",
+        "tools": "Terraform; AzureRM/AWS providers",
+        "resource": "https://developer.hashicorp.com/terraform/tutorials/networking"
+      }
     },
     {
       "id": "D089",
@@ -4896,7 +5104,15 @@ window.LAB_DATA = {
       "learningStageLabel": "Stage 4 of 5 — Advanced practitioner",
       "assignment": "Use Microsoft Learn or public sample data to write basic KQL queries and document findings.",
       "youtube": "https://www.youtube.com/results?search_query=Microsoft%20Sentinel%20KQL%20beginner%20tutorial",
-      "securityIntegrated": true
+      "securityIntegrated": true,
+      "networkPractice": {
+        "title": "Use network telemetry in security investigations",
+        "outcome": "Connect DNS, firewall, VPN, proxy, endpoint and cloud flow logs to SIEM investigations. Understand what each source can prove.",
+        "lab": "Use sample logs to build a timeline for a fictional suspicious connection. Correlate source IP, destination, port, time and user/device context.",
+        "deliverable": "Submit a network investigation worksheet and three detection questions that could be answered with logs.",
+        "tools": "Microsoft Sentinel; KQL sample data",
+        "resource": "https://learn.microsoft.com/en-us/azure/sentinel/"
+      }
     },
     {
       "id": "D098",
@@ -5048,7 +5264,15 @@ window.LAB_DATA = {
       "learningStageLabel": "Stage 4 of 5 — Advanced practitioner",
       "assignment": "Complete a security-focused Azure/AWS Well-Architected review with prioritised recommendations.",
       "youtube": "https://www.youtube.com/results?search_query=Azure%20AWS%20well%20architected%20security%20review%20tutorial",
-      "securityIntegrated": true
+      "securityIntegrated": true,
+      "networkPractice": {
+        "title": "Apply cloud well-architected networking principles",
+        "outcome": "Evaluate segmentation, connectivity, resilience, traffic inspection, private access, monitoring and cost.",
+        "lab": "Review a fictional cloud network against reliability, security, performance and cost principles. Recommend a phased target state.",
+        "deliverable": "Submit a well-architected network assessment with risks, recommendations and trade-offs.",
+        "tools": "Azure Well-Architected; AWS Well-Architected",
+        "resource": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html"
+      }
     },
     {
       "id": "D101",
@@ -5098,7 +5322,15 @@ window.LAB_DATA = {
       "learningStage": 4,
       "learningStageLabel": "Stage 4 of 5 — Advanced practitioner",
       "assignment": "Complete a practical deliverable for Architecture diagrams: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=Architecture%20diagrams%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=Architecture%20diagrams%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Create professional network diagrams and documentation",
+        "outcome": "Use standard symbols and clear layers to document logical and physical topology, addressing, VLANs, circuits, security zones and dependencies.",
+        "lab": "Create a logical diagram and a physical layout for a 30-user office. Include legend, device names, VLANs, IP ranges, uplinks and internet edge.",
+        "deliverable": "Submit editable diagrams plus an IP register, device inventory and change log.",
+        "tools": "diagrams.net; Packet Tracer",
+        "resource": "https://www.diagrams.net/"
+      }
     },
     {
       "id": "D102",
@@ -5149,7 +5381,15 @@ window.LAB_DATA = {
       "learningStageLabel": "Stage 4 of 5 — Advanced practitioner",
       "assignment": "Threat-model a fictional multi-cloud SME environment and map findings to MITRE ATT&CK and NIST CSF.",
       "youtube": "https://www.youtube.com/results?search_query=cloud%20threat%20modeling%20MITRE%20ATT%26CK%20NIST%20CSF%20tutorial",
-      "securityIntegrated": true
+      "securityIntegrated": true,
+      "networkPractice": {
+        "title": "Threat-model an enterprise network",
+        "outcome": "Identify trust boundaries, attack paths, exposed services, lateral movement opportunities and compensating controls.",
+        "lab": "Threat-model a fictional multi-site organisation with users, servers, guest Wi-Fi, cloud services and remote access. Map mitigations to relevant security principles.",
+        "deliverable": "Submit a network threat model with assets, threats, controls, residual risks and monitoring.",
+        "tools": "Microsoft Threat Modeling Tool concepts; MITRE ATT&CK",
+        "resource": "https://attack.mitre.org/"
+      }
     },
     {
       "id": "D103",
@@ -5550,7 +5790,15 @@ window.LAB_DATA = {
       "learningStageLabel": "Stage 5 of 5 — Job-ready capstone",
       "assignment": "Prepare discovery questions for a small financial-services client and identify likely security risks.",
       "youtube": "https://www.youtube.com/results?search_query=cybersecurity%20risk%20assessment%20discovery%20interview%20tutorial",
-      "securityIntegrated": true
+      "securityIntegrated": true,
+      "networkPractice": {
+        "title": "Conduct a network discovery interview with a client",
+        "outcome": "Ask structured questions about users, sites, applications, uptime, internet providers, wireless coverage, security, growth and support expectations.",
+        "lab": "Role-play a discovery meeting for a pharmacy, school or professional-services SME. Capture technical and business constraints without assuming the solution.",
+        "deliverable": "Submit a client network discovery questionnaire and requirements summary.",
+        "tools": "Requirements template; diagrams.net",
+        "resource": "https://www.cisco.com/c/en/us/solutions/small-business.html"
+      }
     },
     {
       "id": "D111",
@@ -5701,7 +5949,15 @@ window.LAB_DATA = {
       "learningStageLabel": "Stage 5 of 5 — Job-ready capstone",
       "assignment": "Complete a mock current-state security assessment and rate findings by risk and business impact.",
       "youtube": "https://www.youtube.com/results?search_query=cybersecurity%20maturity%20assessment%20practical%20tutorial",
-      "securityIntegrated": true
+      "securityIntegrated": true,
+      "networkPractice": {
+        "title": "Assess an organisation's current network state",
+        "outcome": "Inventory devices, topology, IP ranges, VLANs, wireless, internet circuits, firewall rules, firmware, monitoring and documentation gaps.",
+        "lab": "Assess a fictional 40-user office. Rate findings by risk, business impact, urgency and confidence; identify quick wins and dependencies.",
+        "deliverable": "Submit an as-is network assessment and prioritised remediation register.",
+        "tools": "Network inventory template; Wireshark; monitoring concepts",
+        "resource": "https://www.cisa.gov/resources-tools/resources/cybersecurity-performance-goals"
+      }
     },
     {
       "id": "D114",
@@ -5751,7 +6007,15 @@ window.LAB_DATA = {
       "learningStage": 5,
       "learningStageLabel": "Stage 5 of 5 — Job-ready capstone",
       "assignment": "Complete a practical deliverable for Future-state architecture: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=Future-state%20architecture%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=Future-state%20architecture%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Design the future-state network for an SME",
+        "outcome": "Translate requirements into a secure, scalable design covering switching, routing, VLANs, Wi-Fi, firewall, servers, cloud and remote access.",
+        "lab": "Design a 50-user organisation with separate staff, guest, voice, server and management networks. Include a growth allowance and failure considerations.",
+        "deliverable": "Submit a target-state logical topology, VLAN/IP plan, security boundaries and migration assumptions.",
+        "tools": "Packet Tracer; diagrams.net",
+        "resource": "https://www.cisco.com/c/en/us/solutions/small-business/resource-center/networking.html"
+      }
     },
     {
       "id": "D115",
@@ -5852,7 +6116,15 @@ window.LAB_DATA = {
       "learningStage": 5,
       "learningStageLabel": "Stage 5 of 5 — Job-ready capstone",
       "assignment": "Complete a practical deliverable for Cost estimation: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=Cost%20estimation%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=Cost%20estimation%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Estimate network deployment costs and equipment",
+        "outcome": "Learn how to specify routers, managed switches, access points, firewall subscriptions, rack/UPS, cabling, ISP service, support and spares.",
+        "lab": "Prepare a budget for a 20-user office and a 100-user multi-floor office. Compare entry-level and growth-ready options using current vendor quotations or clearly labelled estimates.",
+        "deliverable": "Submit a bill of quantities with assumptions, lifecycle costs, support needs and options.",
+        "tools": "Spreadsheet; vendor datasheets and quotations",
+        "resource": "https://www.cisco.com/c/en/us/solutions/small-business.html"
+      }
     },
     {
       "id": "D117",
@@ -5902,7 +6174,15 @@ window.LAB_DATA = {
       "learningStage": 5,
       "learningStageLabel": "Stage 5 of 5 — Job-ready capstone",
       "assignment": "Complete a practical deliverable for Implementation roadmaps: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=Implementation%20roadmaps%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=Implementation%20roadmaps%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Plan a network deployment and migration",
+        "outcome": "Plan site survey, procurement, staging, configuration backups, pilot, maintenance window, rollback, testing, handover and support.",
+        "lab": "Build a phased implementation plan for replacing a flat office LAN with managed switching, VLANs, business Wi-Fi and firewall segmentation.",
+        "deliverable": "Submit a deployment runbook, timeline, rollback plan, acceptance tests and responsibility matrix.",
+        "tools": "Project plan; change template; Packet Tracer",
+        "resource": "https://www.cisa.gov/resources-tools/resources/cybersecurity-performance-goals"
+      }
     },
     {
       "id": "D118",
@@ -5953,7 +6233,15 @@ window.LAB_DATA = {
       "learningStageLabel": "Stage 5 of 5 — Job-ready capstone",
       "assignment": "Write a professional SOC incident report with timeline, evidence, impact, response and recommendations.",
       "youtube": "https://www.youtube.com/results?search_query=SOC%20incident%20report%20writing%20audit%20evidence%20tutorial",
-      "securityIntegrated": true
+      "securityIntegrated": true,
+      "networkPractice": {
+        "title": "Write professional network incident and outage reports",
+        "outcome": "Document impact, timeline, symptoms, diagnostics, root cause, recovery, communication and preventive actions.",
+        "lab": "Resolve a fictional outage caused by DHCP exhaustion or an incorrect route. Produce a clear technical record and a management-friendly summary.",
+        "deliverable": "Submit an incident report, evidence log and post-incident action tracker.",
+        "tools": "Ticket template; Wireshark; system logs",
+        "resource": "https://www.cisa.gov/resources-tools/resources/cybersecurity-performance-goals"
+      }
     },
     {
       "id": "D119",
@@ -6054,7 +6342,15 @@ window.LAB_DATA = {
       "learningStageLabel": "Stage 5 of 5 — Job-ready capstone",
       "assignment": "Analyse a safe sample alert, assign severity, build a timeline and recommend containment.",
       "youtube": "https://www.youtube.com/results?search_query=SOC%20analyst%20practical%20alert%20investigation%20lab",
-      "securityIntegrated": true
+      "securityIntegrated": true,
+      "networkPractice": {
+        "title": "Capstone 1: deploy a micro-business network",
+        "outcome": "Bring together device selection, topology, IP addressing, Wi-Fi, basic firewalling, printer sharing and support documentation for a 5–10-user business.",
+        "lab": "Build and test the network in Packet Tracer. Include internet edge, switch, wireless, PCs and shared printer/server; validate expected connectivity and isolation.",
+        "deliverable": "Submit Packet Tracer file, topology, IP plan, configuration notes, test results and a short handover guide.",
+        "tools": "Cisco Packet Tracer; diagrams.net",
+        "resource": "https://www.netacad.com/cisco-packet-tracer"
+      }
     },
     {
       "id": "D121",
@@ -6105,7 +6401,15 @@ window.LAB_DATA = {
       "learningStageLabel": "Stage 5 of 5 — Job-ready capstone",
       "assignment": "Complete a fictional BEC case with header analysis, user impact, containment and prevention plan.",
       "youtube": "https://www.youtube.com/results?search_query=phishing%20business%20email%20compromise%20incident%20response%20lab",
-      "securityIntegrated": true
+      "securityIntegrated": true,
+      "networkPractice": {
+        "title": "Capstone 2: deploy a segmented SME network",
+        "outcome": "Design a 30–50-user environment with staff, guest, server, voice/IoT and management segments, DHCP/DNS and controlled inter-VLAN access.",
+        "lab": "Build the topology in Packet Tracer or an equivalent lab. Test allowed and denied traffic and document the troubleshooting process.",
+        "deliverable": "Submit editable lab, VLAN table, addressing plan, ACL/firewall matrix and acceptance test report.",
+        "tools": "Cisco Packet Tracer; Wireshark",
+        "resource": "https://skillsforall.com/"
+      }
     },
     {
       "id": "D122",
@@ -6156,7 +6460,15 @@ window.LAB_DATA = {
       "learningStageLabel": "Stage 5 of 5 — Job-ready capstone",
       "assignment": "Build an identity incident timeline and recommend account containment and access remediation.",
       "youtube": "https://www.youtube.com/results?search_query=Microsoft%20Entra%20identity%20compromise%20investigation%20tutorial",
-      "securityIntegrated": true
+      "securityIntegrated": true,
+      "networkPractice": {
+        "title": "Capstone 3: connect multiple branches securely",
+        "outcome": "Design a head office and two branches with distinct address spaces, site-to-site VPN concepts, central services and resilient internet access.",
+        "lab": "Simulate branch connectivity and document routing, encryption assumptions, access policies and what happens when a tunnel or ISP fails.",
+        "deliverable": "Submit multi-site topology, VPN design, route plan, failover notes and support runbook.",
+        "tools": "Packet Tracer; Azure VPN Gateway/AWS Site-to-Site VPN concepts",
+        "resource": "https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-about-vpngateways"
+      }
     },
     {
       "id": "D123",
@@ -6207,7 +6519,15 @@ window.LAB_DATA = {
       "learningStageLabel": "Stage 5 of 5 — Job-ready capstone",
       "assignment": "Write three basic-to-intermediate KQL hunts against sample logs and document detection gaps.",
       "youtube": "https://www.youtube.com/results?search_query=KQL%20threat%20hunting%20MITRE%20ATT%26CK%20practical%20lab",
-      "securityIntegrated": true
+      "securityIntegrated": true,
+      "networkPractice": {
+        "title": "Capstone 4: troubleshoot a realistic network outage",
+        "outcome": "Apply a disciplined OSI-layer method to DNS, DHCP, duplicate IP, VLAN, routing, firewall, Wi-Fi and ISP problems.",
+        "lab": "Work through a set of fictional support tickets. For each, gather evidence, isolate the fault, apply a safe fix and verify service restoration.",
+        "deliverable": "Submit at least six completed incident tickets with commands, findings, resolution and user communication.",
+        "tools": "Wireshark; PowerShell; Linux tools; Packet Tracer",
+        "resource": "https://www.wireshark.org/docs/"
+      }
     },
     {
       "id": "D124",
@@ -6258,7 +6578,15 @@ window.LAB_DATA = {
       "learningStageLabel": "Stage 5 of 5 — Job-ready capstone",
       "assignment": "Produce a vulnerability remediation tracker and executive security improvement roadmap.",
       "youtube": "https://www.youtube.com/results?search_query=vulnerability%20management%20remediation%20project%20tutorial",
-      "securityIntegrated": true
+      "securityIntegrated": true,
+      "networkPractice": {
+        "title": "Capstone 5: monitor and secure network operations",
+        "outcome": "Combine monitoring, logs, configuration review, access control, backup and vulnerability remediation into an operational routine.",
+        "lab": "Create a monthly network operations checklist and incident escalation matrix for a 50-user SME. Include patching, config backups and review cadence.",
+        "deliverable": "Submit monitoring plan, security baseline, backup procedure, escalation matrix and management dashboard mock-up.",
+        "tools": "Zabbix; Wireshark; Sentinel concepts",
+        "resource": "https://www.zabbix.com/documentation/current/en/manual"
+      }
     },
     {
       "id": "D125",
@@ -6308,7 +6636,15 @@ window.LAB_DATA = {
       "learningStage": 5,
       "learningStageLabel": "Stage 5 of 5 — Job-ready capstone",
       "assignment": "Complete a practical deliverable for Consulting discovery: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=Consulting%20discovery%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=Consulting%20discovery%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Enterprise network discovery and requirements",
+        "outcome": "Gather scale, locations, user groups, critical services, compliance, availability, growth, budget and operational support requirements for a larger organisation.",
+        "lab": "Create a discovery pack for a fictional 250-user organisation with headquarters and three branches. Identify assumptions and unanswered questions.",
+        "deliverable": "Submit a requirements traceability matrix and stakeholder interview summary.",
+        "tools": "Requirements template; diagrams.net",
+        "resource": "https://www.cisco.com/c/en/us/solutions/enterprise-networks/overview.html"
+      }
     },
     {
       "id": "D126",
@@ -6358,7 +6694,15 @@ window.LAB_DATA = {
       "learningStage": 5,
       "learningStageLabel": "Stage 5 of 5 — Job-ready capstone",
       "assignment": "Complete a practical deliverable for Stakeholder interviews: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=Stakeholder%20interviews%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=Stakeholder%20interviews%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Design a scalable enterprise network architecture",
+        "outcome": "Understand core/distribution/access layers, campus design, WAN/branch connectivity, redundancy, wireless and security zones.",
+        "lab": "Design a multi-building organisation with redundant core, access switching, VLANs, routed boundaries, guest wireless and branch connectivity.",
+        "deliverable": "Submit an enterprise logical topology, high-level physical topology and design decision record.",
+        "tools": "Packet Tracer; diagrams.net",
+        "resource": "https://www.cisco.com/c/en/us/solutions/enterprise-networks/enterprise-campus-architecture.html"
+      }
     },
     {
       "id": "D127",
@@ -6408,7 +6752,15 @@ window.LAB_DATA = {
       "learningStage": 5,
       "learningStageLabel": "Stage 5 of 5 — Job-ready capstone",
       "assignment": "Complete a practical deliverable for Requirements gathering: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=Requirements%20gathering%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=Requirements%20gathering%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Build and validate an enterprise network simulation",
+        "outcome": "Translate the approved architecture into a simulation with VLANs, trunks, inter-VLAN routing, ACLs, routing and redundant paths where supported.",
+        "lab": "Implement a representative campus segment in Packet Tracer/GNS3. Test reachability, isolation, routing convergence concepts and failure scenarios.",
+        "deliverable": "Submit simulation file, configurations, validation matrix and a list of design limitations.",
+        "tools": "Packet Tracer; GNS3",
+        "resource": "https://www.netacad.com/cisco-packet-tracer"
+      }
     },
     {
       "id": "D128",
@@ -6458,7 +6810,15 @@ window.LAB_DATA = {
       "learningStage": 5,
       "learningStageLabel": "Stage 5 of 5 — Job-ready capstone",
       "assignment": "Complete a practical deliverable for Current-state assessment: create a configuration, diagram, checklist, script, comparison or documented lab result. Include evidence, explain one decision you made and record one improvement.",
-      "youtube": "https://www.youtube.com/results?search_query=Current-state%20assessment%20beginner%20tutorial%20free%20course"
+      "youtube": "https://www.youtube.com/results?search_query=Current-state%20assessment%20beginner%20tutorial%20free%20course",
+      "networkPractice": {
+        "title": "Document enterprise operations and support handover",
+        "outcome": "Create as-built diagrams, address management, configuration backups, circuit details, escalation paths, maintenance windows and change procedures.",
+        "lab": "Prepare an operations handover pack for the enterprise simulation. Include routine checks, incident triage and disaster recovery contacts by role (not personal data).",
+        "deliverable": "Submit an as-built documentation pack, standard operating procedures and support escalation matrix.",
+        "tools": "diagrams.net; documentation templates",
+        "resource": "https://www.cisa.gov/resources-tools/resources/cybersecurity-performance-goals"
+      }
     },
     {
       "id": "D129",
@@ -6509,7 +6869,15 @@ window.LAB_DATA = {
       "learningStageLabel": "Stage 5 of 5 — Job-ready capstone",
       "assignment": "Present a target-state security architecture with controls, monitoring, incident workflows and phased implementation.",
       "youtube": "https://www.youtube.com/results?search_query=advanced%20Microsoft%20security%20architecture%20SOC%20design%20tutorial",
-      "securityIntegrated": true
+      "securityIntegrated": true,
+      "networkPractice": {
+        "title": "Operate and improve an enterprise network",
+        "outcome": "Practise service monitoring, capacity review, change control, root-cause analysis, vendor escalation, patching and continual improvement.",
+        "lab": "Run a simulated monthly operations review using sample alerts, utilisation data and incident records. Prioritise improvements by service impact and risk.",
+        "deliverable": "Submit a monthly network health report and a 90-day improvement plan.",
+        "tools": "Zabbix; sample logs; spreadsheet",
+        "resource": "https://www.zabbix.com/documentation/current/en/manual"
+      }
     },
     {
       "id": "D130",
@@ -6560,7 +6928,15 @@ window.LAB_DATA = {
       "learningStageLabel": "Stage 5 of 5 — Job-ready capstone",
       "assignment": "Submit a portfolio-ready final report with architecture, threat model, SOC case study, vulnerability register and lessons learned.",
       "youtube": "https://www.youtube.com/results?search_query=enterprise%20cybersecurity%20capstone%20project%20presentation",
-      "securityIntegrated": true
+      "securityIntegrated": true,
+      "networkPractice": {
+        "title": "Final capstone: design a secure hybrid enterprise network",
+        "outcome": "Integrate on-premises campus/branch design, segmentation, resilient connectivity, cloud VNets/VPCs, monitoring, cybersecurity controls and operational handover.",
+        "lab": "Produce a complete fictional enterprise design for headquarters, two branches and Azure/AWS workloads. Include implementation stages, testing, cost assumptions and recovery scenarios.",
+        "deliverable": "Submit portfolio pack: requirements, logical/physical diagrams, IP/VLAN plan, routing/security matrices, cloud design, monitoring plan, deployment/runbook and executive presentation.",
+        "tools": "Packet Tracer; diagrams.net; Azure/AWS architecture references",
+        "resource": "https://learn.microsoft.com/en-us/azure/architecture/networking/"
+      }
     }
   ],
   "resources": [
