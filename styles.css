@@ -93,3 +93,30 @@ body.demo-mode .stats .stat *{color:#f4fff8 !important}
 body.demo-mode .stats .stat span{color:#d5e9df !important}
 body.demo-mode .stats .stat small{color:#c2ddcf !important}
 body.demo-mode .stats .stat strong{color:#ffffff !important}
+
+/* Progressive cybersecurity curriculum and daily learning journal */
+.course-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.course-card{background:#fff;border:1px solid var(--line);border-radius:13px;padding:20px;box-shadow:var(--shadow)}
+.course-card h3{font:800 18px Manrope;margin:8px 0}
+.course-stage{border-top:1px solid var(--line);padding:14px 0 4px;margin-top:12px}
+.course-stage-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.course-stage-head strong{font-size:12px;color:var(--blue)}
+.course-stage-head a,.learning-link{font-size:13px;font-weight:700;color:var(--blue);text-decoration:none}
+.course-stage h4{font:700 14px Manrope;margin:9px 0 5px}
+.course-stage p{font-size:13px;line-height:1.55;color:var(--muted)}
+.assignment-box{background:#edf7f6;border:1px solid #cce7e4;border-radius:10px;padding:16px;margin:18px 0;line-height:1.65;font-size:13px}
+.assignment-box p{margin:9px 0}
+.daily-report{display:grid;gap:12px;margin:12px 0 20px}
+.daily-report label{display:grid;gap:6px;font-size:13px;font-weight:700}
+.daily-report textarea{width:100%;resize:vertical;min-height:70px;border:1px solid var(--line);border-radius:8px;padding:11px 12px;color:var(--ink);font:13px/1.5 'DM Sans',Arial,sans-serif;background:#fbfdfe}
+.daily-report textarea:focus{outline:2px solid #8bd4ce;border-color:var(--teal)}
+.daily-report textarea:disabled{background:#f2f5f6;color:#71818b}
+.learning-link{display:inline-block;margin:4px 0 16px}
+@media(max-width:850px){.course-grid{grid-template-columns:1fr}}
+body.demo-mode .course-card{background:#10312f;border-color:#24564c;color:#e4f4ee}
+body.demo-mode .course-stage{border-color:#24564c}
+body.demo-mode .course-stage h4,body.demo-mode .course-stage-head strong{color:#e4fff0}
+body.demo-mode .course-stage p{color:#b5d2c7}
+body.demo-mode .course-stage-head a,body.demo-mode .learning-link{color:#d5e9df}
+body.demo-mode .assignment-box{background:#19443a;border-color:#39735f;color:#e4f4ee}
+body.demo-mode .daily-report textarea{background:#173e37;border-color:#39735f;color:#d8f4e5}
